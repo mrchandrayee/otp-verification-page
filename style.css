@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; --green: #4cd137; --card: #2f3640; }
+body {
+  min-height: 100vh; margin: 0; padding: 32px 16px;
+  display: grid; place-items: center;
+  background: #dfe6e9; color: #2d3436;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.page { width: min(100%, 520px); text-align: center; }
+.eyebrow { color: #8b929a; font-size: 10px; letter-spacing: .16em; font-weight: 700; }
+h1 { font-size: 20px; margin: 12px 0 20px; }
+.container {
+  width: min(100%, 330px); min-height: 290px; margin: 0 auto;
+  padding: 35px 24px 24px; border-radius: 15px;
+  background: var(--card); color: var(--green);
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  box-shadow: 0 15px 35px #2d343633;
+}
+h2 { margin: 0 0 24px; font-size: 17px; letter-spacing: .04em; }
+#otpForm { width: 100%; }
+.otp-inputs { display: flex; justify-content: center; gap: 7px; }
+.otp-input {
+  width: 34px; height: 38px; padding: 0;
+  border: 1px solid #ecf0f1; border-radius: 5px;
+  outline: none; text-align: center; font-size: 20px; font-weight: 700;
+  color: var(--green); background: transparent; caret-color: var(--green);
+  transition: border-color .18s, box-shadow .18s, background .18s;
+}
+.otp-input:focus { border-color: var(--green); box-shadow: 0 0 0 3px #4cd13725; }
+.otp-input.filled { background: #4cd13712; }
+.resend-text { color: #dfe6e9; font-size: 11px; margin: 17px 0 13px; }
+.resend-text a { color: var(--green); text-decoration: none; font-weight: 700; margin-left: 4px; }
+.resend-text a:hover { text-decoration: underline; }
+.verify-btn {
+  border: 1px solid var(--green); border-radius: 18px; padding: 7px 23px;
+  color: var(--green); background: transparent; font-size: 11px;
+  cursor: pointer; transition: background .2s, color .2s, transform .2s;
+}
+.verify-btn:hover, .verify-btn:focus-visible { background: var(--green); color: #202a22; }
+.verify-btn:active { transform: scale(.97); }
+.feedback { min-height: 14px; margin: 11px 0 0; font-size: 10px; color: #ff7675; }
+.feedback.success { color: var(--green); }
+.hint { font-size: 11px; color: #636e72; margin: 17px 0 24px; }
+.hint strong { color: #2d3436; letter-spacing: .12em; }
+footer { font-size: 10px; color: #636e72; }
+footer strong { color: #2d3436; }
+@media (max-width: 380px) {
+  body { padding: 20px 12px; }
+  .container { padding-inline: 18px; }
+}

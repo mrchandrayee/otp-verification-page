@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2f3640">
+  <title>OTP Verification Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <div class="eyebrow">#MZcode &nbsp; #HTML &nbsp; #CSS &nbsp; #JS</div>
+    <h1>OTP Verification Page</h1>
+
+    <section class="container" aria-labelledby="heading">
+      <h2 id="heading">OTP VERIFICATION</h2>
+      <form id="otpForm" novalidate>
+        <div class="otp-inputs" aria-label="Enter four digit verification code">
+          <input class="otp-input" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="1" aria-label="Digit 1" autofocus>
+          <input class="otp-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+          <input class="otp-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+          <input class="otp-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+        </div>
+        <p class="resend-text">Don't get the code? <a href="#" id="resendLink">Resend</a></p>
+        <button type="submit" class="verify-btn">Verify</button>
+        <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <p class="hint">Demo OTP: <strong>4567</strong></p>
+    <footer>Watch the complete video on my youtube channel: <strong>@mzcode01</strong></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
